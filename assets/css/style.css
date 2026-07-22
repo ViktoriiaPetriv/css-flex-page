@@ -1,11 +1,13 @@
 html {
   --main-dark-color: #333;
   --main-light-color: #fff;
+
+  color: var(--main-dark-color);
 }
 
 body {
   font-family: Arial, Helvetica, sans-serif;
-  font-size: 1.1rem;
+  font-size: 1.1em;
   line-height: 1.5;
 }
 
@@ -13,7 +15,8 @@ body {
   display: flex;
   justify-content: center;
   color: var(--main-light-color);
-  background: var(--main-dark-color) url("https://images.unsplash.com/photo-1468657988500-aca2be09f4c6?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTR8fGRhcmt8ZW58MHx8MHx8fDA%3D");
+  background: var(--main-dark-color)
+    url("https://images.unsplash.com/photo-1468657988500-aca2be09f4c6?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTR8fGRhcmt8ZW58MHx8MHx8fDA%3D");
   background-position: center;
   background-size: cover;
   width: 100%;
@@ -25,30 +28,56 @@ body {
   flex-direction: column;
   text-align: center;
   max-width: 850px;
-  padding: 0 1.5rem;
-  align-items: center;  
+  padding: 0 1.5em;
+  align-items: center;
 }
 
 .hero__title {
-  font-size: 2rem;
+  font-size: 2em;
   font-weight: bold;
   padding: calc(100 / 16 * 1rem) 0 0 0;
 }
 
-.hero__text {
-  padding: 1rem 0;
+.hero__text,
+.content-section__title {
+  padding: 1em 0;
 }
 
 .hero__button {
-    display: inline-block;
-    border: 1px solid #666;
-    padding: 1rem 2rem;
-    color: var(--main-light-color);
-    text-decoration: none;
-    margin: 0.5rem 0;
+  display: inline-block;
+  border: 1px solid #666;
+  padding: 1em 2em;
+  color: var(--main-light-color);
+  text-decoration: none;
+  margin: 0.5rem 0;
 }
 
 .hero__button:hover {
-    color: var(--main-dark-color);
-    background-color: #eaeaea;
+  color: var(--main-dark-color);
+  background-color: #eaeaea;
+}
+
+.content-section {
+  display: flex;
+  justify-content: center;
+  text-align: center;
+}
+
+.content-section__wrap {
+  max-width: 850px;
+  padding: 0 0 2em;
+}
+
+.about {
+  background-color: #eaeaea;
+}
+
+.about .content-section__text {
+  column-count: 2;
+  padding: 0 0 1em 0;
+}
+
+.content-section__title {
+  font-size: 1.5em;
+  font-weight: bold;
 }
