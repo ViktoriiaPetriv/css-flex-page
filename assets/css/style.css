@@ -66,6 +66,18 @@ body {
 
 .content-section__wrap {
   max-width: 850px;
+}
+
+.content-section__text {
+  padding: 1em 0;
+}
+
+.content-section__title {
+  font-size: 1.5em;
+  font-weight: bold;
+}
+
+.about .content-section__wrap {
   padding: 0 0 2em;
 }
 
@@ -76,11 +88,6 @@ body {
 .about .content-section__text {
   column-count: 2;
   padding: 0 0 1em 0;
-}
-
-.content-section__title {
-  font-size: 1.5em;
-  font-weight: bold;
 }
 
 .cards {
@@ -106,4 +113,8 @@ body {
   font-size: 1.17em;
   font-weight: bold;
   padding: 1em 0;
+}
+
+.digital {
+  padding: 2em;
 }
