@@ -115,6 +115,28 @@ body {
   padding: 1em 0;
 }
 
-.digital {
+.digital, .contact, .company {
   padding: 2em;
 }
+
+.contact {
+  background-color: #2690d4;
+  color: var(--main-light-color);
+}
+
+.company {
+  background-color: var(--main-dark-color);
+  color: var(--main-light-color);
+}
+
+.content-section__column {
+    flex: 1;
+}
+
+.content-section__email {
+    display: block;
+    padding: 1em 0;
+    color: inherit;
+    text-decoration: none;
+}
+
