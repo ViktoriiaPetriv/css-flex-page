@@ -115,7 +115,7 @@ body {
   padding: 1em 0;
 }
 
-.digital, .contact, .company {
+.digital, .contact, .company, .dark-bg {
   padding: 2em;
 }
 
@@ -140,3 +140,16 @@ body {
     text-decoration: none;
 }
 
+.dark-bg {
+  background-color: #000;
+}
+
+.dark-bg .content-section__text {
+  padding: 0;
+  color: var(--main-light-color);
+}
+
+.author {
+  text-decoration: none;
+  color: #2690d4;
+}
